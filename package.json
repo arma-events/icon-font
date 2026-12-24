@@ -25,7 +25,7 @@
   "devDependencies": {
     "@neoskop/ligscrib": "^2.1.0",
     "prettier": "^3.9.9",
-    "sass": "^1.105.1"
+    "sass": "^2.2.0"
   },
   "dependencies": {
     "lucide": "^1.53.0"
